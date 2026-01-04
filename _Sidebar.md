@@ -11,6 +11,5 @@
 
 ## 常用资源
 
--   [HFUT-Thesis 模板仓库](HFUT-Thesis)
--   [Thesis.pdf 示例](HFUT-Thesis/Thesis.pdf)
--   [README：工具链与参考资料](HFUT-Thesis/README)
+-   [HFUT-Thesis 模板下载](https://github.com/shinyypig/HFUT-Thesis/archive/refs/heads/main.zip)
+-   [Adobe 字体下载](https://github.com/shinyypig/HFUT-Thesis/releases/download/fonts/fonts.zip)
